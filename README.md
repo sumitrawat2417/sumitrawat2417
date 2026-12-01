@@ -109,11 +109,11 @@ I'm looking for a role in **embedded / firmware, AI & ML, or full-stack engineer
 
 ---
 
-### ⌚ Cortex S3 AI — Autonomous Multimodal AI Smartwatch *(Flagship Hardware)*
+### <img src="assets/cortex-s3.png" height="24" alt="Cortex S3 AI Logo" /> Cortex S3 AI — Autonomous Multimodal AI Smartwatch *(Flagship Hardware)*
 
 > *A smartwatch that senses the world through a camera, microphone and IMU, and thinks with fast cloud LLMs. Designed end to end: hardware, a custom OS, and a companion app.*
 
-🔗 **[Public Details Repo](https://github.com/sumitrawat2417/cortex-s3-ai-public)** · *Source is private and closed.*
+🔗 **[Demo Video](https://drive.google.com/file/d/1skNatZr5sLwUapD8Ce8F6Iqmj88R_yZZ/view) · [Public Details Repo](https://github.com/sumitrawat2417/cortex-s3-ai-public)** · *Source is private and closed.*
 
 **Hardware:** Seeed XIAO ESP32-S3 Sense · dual-core 240 MHz · 8 MB octal PSRAM · 1.3" 240×240 ST7789 · OV2640 camera · PDM mic · MPU6050 IMU · MicroSD · capacitive touch bezel · haptics · 350 mAh LiPo
 **Firmware:** C++ · FreeRTOS
@@ -129,7 +129,7 @@ I'm looking for a role in **embedded / firmware, AI & ML, or full-stack engineer
 
 ---
 
-### 📡 CorLink — Cortex S3 AI Companion App
+### <img src="assets/corlink.png" height="24" alt="CorLink Logo" /> CorLink — Cortex S3 AI Companion App
 
 > *A Web Bluetooth console and multimodal AI hub. Runs entirely in the browser with no backend.*
 
